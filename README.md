@@ -2,7 +2,7 @@
 
 Next.js App Router + React 的独立商品图创作工作台。浏览器通过本站服务端接入 Dify Chatflow，没有 iframe。
 
-- 产品介绍（GitHub Pages）：https://bennykb0824-prog.github.io/yingwu-product-agent/
+- 产品介绍（GitHub Pages）：https://bennyxpan.github.io/yingwu-product-agent/
 - 在线生成器（Vercel）：https://yingwu-product-agent.vercel.app/
 
 ## 介绍页维护
